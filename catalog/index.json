@@ -7,5 +7,46 @@
     "GHWTDE",
     "Clone Hero / YARG"
   ],
-  "songs": []
+  "songs": [
+    {
+      "artist": "Patricio Rey y sus Redonditos de Ricota [Indio Solari]",
+      "song": "Jijiji",
+      "download_url": "https://www.enchor.us/chart/11b1ba4c4e83310f50fe853fc3283b6e",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "C.H. Uruguay",
+      "source_page_url": "https://www.enchor.us/chart/11b1ba4c4e83310f50fe853fc3283b6e",
+      "notes": "",
+      "file": "songs/Patricio Rey y sus Redonditos de Ricota [Indio Solari] - Jijiji.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/11b1ba4c4e83310f50fe853fc3283b6e",
+        "final_url": "https://www.enchor.us/chart/11b1ba4c4e83310f50fe853fc3283b6e",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    },
+    {
+      "artist": "Patricio Rey y sus Redonditos de Ricota [Indio Solari]",
+      "song": "Jijiji",
+      "download_url": "https://www.enchor.us/chart/986437cee7a38b6ad3702b0ec571cb58",
+      "source": "CCDG / Enchor",
+      "formats": "Clone Hero / YARG",
+      "charter": "C.H. Uruguay",
+      "source_page_url": "https://www.enchor.us/chart/986437cee7a38b6ad3702b0ec571cb58",
+      "notes": "",
+      "file": "songs/Patricio Rey y sus Redonditos de Ricota [Indio Solari] - Jijiji.md",
+      "redirect_analysis": {
+        "original_url": "https://www.enchor.us/chart/986437cee7a38b6ad3702b0ec571cb58",
+        "final_url": "https://www.enchor.us/chart/986437cee7a38b6ad3702b0ec571cb58",
+        "status_code": 200,
+        "redirects_to_song": true,
+        "hops": [],
+        "content_type": "text/html; charset=utf-8",
+        "reason": "Resolved to recognized rhythm-game/download host"
+      }
+    }
+  ]
 }
